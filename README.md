@@ -13,6 +13,8 @@ No requiere Python para jugar. `recursos/crear_audio.py` es una utilidad opciona
 
 ## Controles
 
+**Nueva prueba visual 3D:** abre `Ver_Pueblo_3D.cmd` o ejecuta `escenas/pueblo_3d.tscn` con F6 en Godot. Consulta [PUEBLO_3D.md](PUEBLO_3D.md) para controles y archivos editables de Blender. La aventura original sigue siendo la escena principal.
+
 | Tecla | Acción |
 | --- | --- |
 | WASD / flechas | Caminar |

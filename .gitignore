@@ -17,3 +17,5 @@ pruebas/temporal*
 .idea/
 Thumbs.db
 desktop.ini
+*.blend1
+*.blend2
